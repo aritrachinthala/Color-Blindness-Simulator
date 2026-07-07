@@ -39,7 +39,3 @@ The original image is displayed.
 JavaScript draws the image on an HTML5 <canvas>.
 When the user selects a color blindness mode, JavaScript modifies the RGB values of every pixel using transformation matrices to simulate that type of color vision deficiency.
 The processed image is displayed beside the original for comparison.
-Languages Used
-HTML5
-CSS3
-JavaScript (Canvas API)
